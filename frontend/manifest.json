@@ -1,0 +1,18 @@
+{
+  "name": "ClutchCS2 — Аналитика CS2",
+  "short_name": "ClutchCS2",
+  "description": "Мобильная статистика матчей, клатчей, карт и разборов ClutchCS2",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0B0B11",
+  "theme_color": "#0B0B11",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

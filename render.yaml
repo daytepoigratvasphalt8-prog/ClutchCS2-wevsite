@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: clutchcs2-web-api
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --bind 0.0.0.0:$PORT --workers 2 --threads 4 --timeout 60 wsgi:app
+    disk:
+      name: clutch-sqlite-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: CLUTCH_DB_PATH
+        value: /var/data/clutch_web.db
+      - key: CLUTCH_CORS_ORIGINS
+        value: https://daytepoigratvasphalt8-prog.github.io
+      - key: CLUTCH_JWT_SECRET
+        generateValue: true
+      - key: CLUTCH_ADMIN_USER
+        value: player
+      - key: CLUTCH_ADMIN_PASSWORD
+        sync: false
+      - key: CLUTCH_SYNC_KEY
+        sync: false
+      - key: CLUTCH_PUBLIC_READ
+        value: "false"

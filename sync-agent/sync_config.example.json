@@ -1,0 +1,6 @@
+{
+  "api_url": "https://your-clutch-api.onrender.com",
+  "sync_key": "PASTE_YOUR_CLUTCH_SYNC_KEY_HERE",
+  "db_path": "%LocalAppData%\\Clutch\\clutch.db",
+  "poll_interval_seconds": 15
+}
